@@ -13,3 +13,5 @@
 
 /* Frame the original photo around the face and upper body. */
 .portrait-crop{position:relative;overflow:hidden;flex-shrink:0}.portrait-crop img{position:absolute;width:296%;max-width:none;height:auto;left:-82%;top:-10%}
+
+.contact-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-bottom:13px}.wechat-contact{position:relative;display:inline-block}.wechat-contact summary{display:flex;align-items:center;justify-content:center;width:32px;height:32px;cursor:pointer;color:#159b52;border-radius:6px;list-style:none}.wechat-contact summary::-webkit-details-marker{display:none}.wechat-contact summary:hover,.wechat-contact[open] summary{background:#eef8f1}.wechat-card{position:absolute;z-index:5;top:38px;right:0;white-space:nowrap;padding:10px 14px;background:#fff;border:1px solid #dbe5df;border-radius:8px;box-shadow:0 5px 18px #15352618;font-size:13px;color:var(--ink);user-select:text}
